@@ -1,0 +1,157 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Connexion à Creality K1",
+        "description": "Entrez l'adresse IP de votre imprimante Creality K1, K1C ou K1 Max.",
+        "data": {
+          "ip_address": "Adresse IP"
+        }
+      },
+      "reconfigure": {
+        "title": "Reconfigurer Creality K1",
+        "description": "Mettre à jour l'adresse IP de votre imprimante Creality K1.",
+        "data": {
+          "ip_address": "Adresse IP"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Échec de connexion, vérifiez l'adresse IP et que l'imprimante est allumée.",
+      "unknown": "Erreur inattendue"
+    },
+    "abort": {
+      "already_configured": "L'appareil est déjà configuré",
+      "reconfigure_successful": "Reconfiguration réussie"
+    }
+  },
+  "entity": {
+    "sensor": {
+      "print_state": {
+        "name": "État d'impression"
+      },
+      "print_file_name": {
+        "name": "Fichier en cours"
+      },
+      "error_code": {
+        "name": "Code d'erreur"
+      },
+      "real_time_speed": {
+        "name": "Vitesse temps réel"
+      },
+      "nozzle_temperature": {
+        "name": "Température buse"
+      },
+      "bed_temperature": {
+        "name": "Température plateau"
+      },
+      "box_temperature": {
+        "name": "Température enceinte"
+      },
+      "print_progress": {
+        "name": "Progression"
+      },
+      "total_layer": {
+        "name": "Couches totales"
+      },
+      "working_layer": {
+        "name": "Couche actuelle"
+      },
+      "used_material": {
+        "name": "Filament utilisé"
+      },
+      "print_job_time": {
+        "name": "Durée totale"
+      },
+      "print_left_time": {
+        "name": "Temps restant"
+      },
+      "timelapses": {
+        "name": "Timelapses"
+      }
+    },
+    "switch": {
+      "printer_light": {
+        "name": "Éclairage"
+      },
+      "ai_detection": {
+        "name": "Détection IA"
+      },
+      "ai_pause_print": {
+        "name": "Pause IA"
+      },
+      "ai_first_floor": {
+        "name": "Inspection IA 1re couche"
+      }
+    },
+    "binary_sensor": {
+      "material_detect": {
+        "name": "Capteur de filament"
+      },
+      "tf_card": {
+        "name": "Carte SD"
+      }
+    },
+    "number": {
+      "feedrate_pct": {
+        "name": "Vitesse d'impression"
+      },
+      "flowrate_pct": {
+        "name": "Débit"
+      }
+    },
+    "fan": {
+      "model_fan": {
+        "name": "Ventilateur pièce"
+      },
+      "case_fan": {
+        "name": "Ventilateur boîtier"
+      },
+      "side_fan": {
+        "name": "Ventilateur latéral"
+      }
+    },
+    "button": {
+      "pause_print": {
+        "name": "Mettre en pause"
+      },
+      "resume_print": {
+        "name": "Reprendre"
+      },
+      "stop_print": {
+        "name": "Arrêter"
+      },
+      "home_xy": {
+        "name": "Origine XY"
+      },
+      "home_z": {
+        "name": "Origine Z"
+      }
+    },
+    "climate": {
+      "nozzle_heater": {
+        "name": "Chauffe buse"
+      },
+      "bed_heater": {
+        "name": "Chauffe plateau"
+      }
+    },
+    "camera": {
+      "camera": {
+        "name": "Caméra"
+      }
+    }
+  },
+  "services": {
+    "get_timelapses": {
+      "name": "Récupérer les timelapses",
+      "description": "Récupère la liste des timelapses enregistrés sur la Creality K1.",
+      "fields": {
+        "config_entry_id": {
+          "name": "Entrée de configuration",
+          "description": "Imprimante Creality K1 à interroger."
+        }
+      }
+    }
+  }
+}
